@@ -4,7 +4,7 @@ Rugby simulation based on the Claremont Colleges Rugby Club's formation & plays.
 
 A simulation for the Claremont Colleges Lions.
 
-A browser-based rugby training game built with HTML, CSS, JavaScript, and Canvas.
+A browser-based rugby training game built with principles learned from CSCI006: Intro to Computer Science with AI
 
 ## Play locally
 
