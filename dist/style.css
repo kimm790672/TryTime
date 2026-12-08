@@ -7,3 +7,26 @@
 .tactics{padding:18px 22px;background:#1b2a24;border:1px solid #405641;border-radius:8px;margin-top:16px}.tacticTop{display:flex;justify-content:space-between;gap:18px;align-items:center}.tacticTop h2{font-size:24px}.tacticTop label{margin:0 0 6px}.tactics p{font-size:14px;color:#b3c5b3;margin:10px 0}.feedButtons,.actionButtons{display:flex;gap:8px;flex-wrap:wrap}.feedButtons button{flex:1;background:#344e2c;border-color:#8fa85c;color:#e5f5b2;font-weight:700}.actionButtons{margin-top:10px}.actionButtons button{flex:1;font-size:14px}.feedButtons [hidden]{display:none}.tactics button:disabled{opacity:.35}.speed{min-width:155px;max-width:220px;width:28%}.speed label{margin:0 0 8px;display:flex;justify-content:space-between}.speed input{width:100%;accent-color:#d9ee84;cursor:pointer}.rangeEnds{display:flex;justify-content:space-between;font-size:11px;letter-spacing:0;color:#b3c5b3}.speed output{color:#e5f5b2;font-size:15px;letter-spacing:0}@media(max-width:740px){.bottom{flex-wrap:wrap}.speed{width:100%;max-width:none}.tactics{padding:14px}.actionButtons button{padding:12px 8px}.tacticTop h2{font-size:22px}}
 
 .brand-copy{display:flex;flex-direction:column;gap:5px}.brand small{font-size:14px;line-height:1.3;letter-spacing:0;font-weight:400;border:0;padding:0;margin:0}.brand{min-width:0}header{gap:16px;height:auto;min-height:88px;padding-top:12px;padding-bottom:12px}header button{flex-shrink:0}@media(max-width:740px){.brand{gap:8px}.brand small{font-size:12px}.mark{font-size:28px}header{padding:12px 16px}header button{font-size:12px;padding:10px}}
+
+/* Settings fold away; live decisions stay beside the pitch. */
+main{grid-template-columns:minmax(0,1fr) 290px;gap:24px;align-items:start}
+.settings-panel{grid-column:1/-1;border:1px solid #405641;border-radius:8px;background:#1b2a24}
+.settings-panel summary{cursor:pointer;padding:16px 20px;font-weight:700;color:#e5f5b2}
+.settings-panel summary span{font-size:14px;font-weight:400;color:#a9b8ac;margin-left:16px}
+.settings-panel summary:focus-visible{outline:3px solid #e5c678;outline-offset:3px}
+.settings-panel aside{padding:0 20px 20px;display:grid;grid-template-columns:240px minmax(240px,1fr);gap:0 28px;border:0}
+.settings-panel aside>.eyebrow,.settings-panel h1,.settings-panel .intro{display:none}
+.settings-panel .tabs{grid-column:1/-1;max-width:400px;margin-bottom:8px}
+.settings-panel .coach{margin:0;padding:16px 0;border:0}
+.settings-panel .coach p{margin-bottom:0}
+.arena{min-width:0;order:0}
+.play-toolbar{display:flex;gap:12px;margin-bottom:20px;align-items:stretch}
+.play-toolbar .primary{margin:0;width:auto;min-width:180px;gap:20px}
+.play-toolbar .row{margin:0;gap:8px}
+.tactics{margin:0;position:sticky;top:20px;padding:20px;min-width:0}
+.tacticTop{display:block}.tacticTop>div+div{margin-top:18px}
+.feedButtons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.actionButtons{display:grid;grid-template-columns:1fr}
+.tactics .note{border-top:1px solid #405641;padding-top:14px}
+@media(max-width:1000px){main{grid-template-columns:minmax(0,1fr) 250px;gap:16px;padding:20px}.tactics{padding:16px}.stats{gap:8px}.scoreboard{gap:12px}}
+@media(max-width:740px){main{display:flex;flex-direction:column;padding:16px}.settings-panel,.arena,.tactics{width:100%}.settings-panel{order:0}.arena{order:1}.tactics{order:2;position:static}.settings-panel aside{display:block;padding:0 16px 16px}.settings-panel summary span{display:block;margin:6px 0 0 20px}.play-toolbar{flex-wrap:wrap}.play-toolbar .primary,.play-toolbar .row{flex:1;min-width:140px}.actionButtons{grid-template-columns:repeat(3,minmax(0,1fr))}.feedButtons{grid-template-columns:repeat(4,minmax(0,1fr))}.feedButtons button{padding:12px 4px}}
