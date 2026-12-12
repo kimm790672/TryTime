@@ -1,5 +1,7 @@
 # TryTime
 
+**[Play TryTime in your browser](https://kimm790672.github.io/TryTime/)**
+
 Rugby simulation based on the Claremont Colleges Rugby Club's formation & plays.
 
 A simulation for the Claremont Colleges Lions.
