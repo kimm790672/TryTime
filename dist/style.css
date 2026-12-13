@@ -78,3 +78,37 @@ h2,.stats b{font-size:23px;margin:0}.stats{gap:12px}.stats div{min-width:38px}
  .pitchwrap{width:min(100%,calc((100dvh - 124px) * 1.515))}
  .touch{margin-top:4px}.touch button{padding:6px 0}.bottom{display:none}
 }
+
+/* Center settings over the pitch and pace control. */
+header{display:grid;column-gap:10px}
+#settingsButton{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:16px;background:#354722;border:1px solid #d9ee84;color:#edffac;padding:10px 18px;white-space:nowrap}
+#settingsButton:hover,#settingsButton:focus-visible{background:#d9ee84;color:#182516}
+#help{justify-self:end}
+.play-toolbar{justify-self:end;grid-column:3;grid-row:1}
+#help{grid-column:4;grid-row:1}
+header{grid-template-columns:calc((100% - clamp(250px,23vw,330px) - 14px)/2 - 105px) 190px 1fr auto}
+@media(max-width:1160px){
+ .brand small,.play-toolbar .primary span{display:none}
+
+ .play-toolbar button,.play-toolbar .row button,header #help{padding-inline:9px}
+}
+@media(max-width:940px){
+ header{grid-template-columns:calc(50% - 214px) 148px 1fr auto}
+ #settingsButton{font-size:14px;padding:9px 6px;gap:5px}
+
+ .play-toolbar button,.play-toolbar .row button,header #help{padding-inline:6px;font-size:13px}
+}
+@media(max-width:720px) and (orientation:portrait),(max-width:540px){
+ header{grid-template-columns:1fr auto 1fr;column-gap:4px}
+ #help{grid-column:3}
+ .play-toolbar{grid-column:1/-1;grid-row:2;margin:0;justify-self:stretch}
+ #settingsButton{padding:7px 10px}
+ .mark{display:none}
+}
+@media(orientation:landscape) and (max-height:580px) and (min-width:541px){
+ header{grid-template-columns: max(80px,calc(50% - 183px)) 134px 1fr auto;column-gap:5px}
+ #help{grid-column:4}
+ .play-toolbar{gap:4px}
+ #settingsButton{padding:5px;font-size:13px}
+ .play-toolbar button,.play-toolbar .row button,header #help{font-size:12px;padding-inline:4px}
+}
