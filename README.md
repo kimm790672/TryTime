@@ -13,13 +13,14 @@ A browser-based rugby training game built with principles learned from CSCI006: 
 ### Attack from the ruck
 
 - **Choose your formation.** Use 1–3–3–1 for two balanced three-forward pods, or switch to 1–4–2–1 to put four forwards on one side and two on the other.
-- **Pick who gets the ball from nine.** Select the left or right pod, then choose a highlighted forward. Role 1 is closest to the scrum-half, followed by 2, 3 and, in a four-player pod, 4. Each player's shirt number stays inside their circle.
-- **Read the defence.** Feed 2 and run a direct hit line, tip a short pass to 3, or pull the ball behind the pod to a back. In the four-player pod, feed 3 to tip to 4 or pull to the left back wearing 12. You can queue a pull while the ball is in flight and keep steering through the pass.
+- **Feed the pod.** In 1–4–2–1, choose 2 or 3. Role 1 is closest to nine. The fourth forward runs the crash line. Shirt numbers stay inside the circles.
+- **Read the defence.** Two can tip to 3. Three can carry, tip to the crash runner or pull to 12. From 12, choose the crash runner or either outside forward.
+- **Play the second phase.** When 3 carries, 2 and the crash runner clear out. Another player relieves the crash runner. Nine can then feed either outside forward, the crash runner, the back behind the pair or 1 on a short Egg carry.
 
 ### Play off the lineout
 
 - **Call the play.** Start with one of five presets or build a call. Choose five forwards or a full seven, spread or bunch the line, then send the jumper and lifters to the front (RTF), middle or back (RTB).
-- **Choose the delivery.** Silver sends the ball off the top. Gold brings the jumper down before the pass. Play through the scrum-half (9) or fly-half (10), or form a maul and steer the drive before releasing the ball.
+- **Choose the delivery.** Silver sends the ball off the top. Gold brings the jumper down before the pass. Hands via 9 moves the ball through 10, 12, 13 and 14 before the pod resets infield at contact. Choose 10 for manual control or drive a maul.
 
 ### Keep the attack alive
 
@@ -33,10 +34,12 @@ A browser-based rugby training game built with principles learned from CSCI006: 
 | --- | --- |
 | WASD / arrows | Move the controlled player |
 | Click teammate / Q / E | Pass to teammate / nearest receiver left or right |
-| 1–4 | Choose a pod receiver when the ruck is ready |
+| 1–3 | Choose a highlighted receiver. In 1–4–2–1, start with 2 or 3. |
+| 1 / 2 / C | From the pull back or the next ruck, choose outside 1, outside 2 or crash |
+| G | Run Egg off nine at the second ruck |
 | H | Run a hit line |
-| T | Pod 2 tips to 3; in the four-player pod, 3 tips to 4 |
-| B | Pull behind to a back; pod 3 in 1–4–2–1 pulls to the left back |
+| T | Two tips to 3 or 3 tips to the crash runner |
+| B | Pull behind the pod or feed the deep back from the second ruck |
 | P | Pause / resume |
 | Space | Start / resume |
 

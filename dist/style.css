@@ -112,3 +112,9 @@ header{grid-template-columns:calc((100% - clamp(250px,23vw,330px) - 14px)/2 - 10
  #settingsButton{padding:5px;font-size:13px}
  .play-toolbar button,.play-toolbar .row button,header #help{font-size:12px;padding-inline:4px}
 }
+.feedButtons button:last-child:not([hidden]){grid-column:1/-1}
+.feedButtons button:not([hidden]){min-width:0}
+@media(max-width:540px),(max-width:720px) and (orientation:portrait){
+ .feedButtons:has(#feed5:not([hidden])){display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .feedButtons #feed5{grid-column:auto}
+}
